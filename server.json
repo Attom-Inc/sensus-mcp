@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "so.sensus/trust",
+  "version": "1.0.0",
+  "title": "Sensus",
+  "description": "Official license and business registration records for US service businesses. Verify is public and requires no API key.",
+  "websiteUrl": "https://sensus.so/developers/trust-api",
+  "repository": {
+    "url": "https://github.com/Attom-Inc/sensus-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sensus.so/v1/mcp",
+      "supportedProtocolVersions": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ],
+      "headers": [
+        {
+          "name": "x-pilot-key",
+          "description": "Optional. Search and changes require a pilot key. Verify does not.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
