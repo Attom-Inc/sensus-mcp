@@ -3,12 +3,14 @@
 Official Model Context Protocol (MCP) connector guide and server card for **Sensus** — verifiable US service-business license and registration records with official source provenance, as-of dates, and honest `unknown` markings when no service license match exists.
 
 - **Live Streamable HTTP endpoint:** `https://sensus.so/v1/mcp`
-- **Server Card:** https://sensus.so/mcp/server-card
+- **Server Card:** https://sensus.so/v1/mcp/server-card
 - **MCP discovery document:** https://sensus.so/.well-known/mcp.json
 - **OpenAPI schema:** https://sensus.so/v1/openapi.json
 - **Developer portal:** https://sensus.so/developers
 - **Methodology & evidence policy:** https://sensus.so/methodology
-- **Open dataset (CC BY 4.0, 567,869 records):** https://github.com/Attom-Inc/sensus-open-dataset · Zenodo DOI [10.5281/zenodo.25841743](https://doi.org/10.5281/zenodo.25841743) · [Hugging Face](https://huggingface.co/datasets/Djm12/sensus-us-service-businesses) · [Kaggle](https://www.kaggle.com/datasets/davidmotta/sensus-us-service-business-register-9-states)
+- **Open dataset (CC BY 4.0, 9,417,903 records, 56 US jurisdictions, 58 official sources):** https://github.com/Attom-Inc/sensus-open-dataset · Zenodo Version DOI [10.5281/zenodo.25900550](https://doi.org/10.5281/zenodo.25900550) (Concept DOI [10.5281/zenodo.25841742](https://doi.org/10.5281/zenodo.25841742)) · [Hugging Face](https://huggingface.co/datasets/Djm12/sensus-us-service-businesses) · [Kaggle](https://www.kaggle.com/datasets/davidmotta/sensus-us-service-business-register-9-states)
+- **Official MCP Registry (`so.sensus/trust` v1.0.0):** https://registry.modelcontextprotocol.io/v0.1/servers/so.sensus%2Ftrust/versions/latest · **PulseMCP:** https://www.pulsemcp.com/servers?q=sensus
+- **National Register Report (2026):** https://sensus.so/reports/us-service-business-register-2026
 
 > **No API key required for `verify`.** Search and snapshot change feeds require a pilot or production key passed in the `x-pilot-key` header (request one at `hello@sensus.so`). Payment never alters any fact, license status, or ranking.
 
